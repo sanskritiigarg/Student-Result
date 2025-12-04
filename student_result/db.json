@@ -1,0 +1,25 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "ABC",
+      "section": "A",
+      "marks": 89,
+      "grade": "A"
+    },
+    {
+      "id": "2",
+      "name": "PQR",
+      "section": "B",
+      "marks": 76,
+      "grade": "B"
+    },
+    {
+      "id": "3",
+      "name": "XYZ",
+      "section": "A",
+      "marks": 89,
+      "grade": "A"
+    }
+  ]
+}
